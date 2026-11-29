@@ -1,0 +1,48 @@
+{
+  "current": {
+    "color_ww": "#F5F4EF",
+    "color_gr": "#191C18",
+    "color_si": "#DADCD5",
+    "color_li": "#C3DA78",
+    "color_soft": "#4B4F4A",
+
+    "price_monthly": 57,
+    "sachets_monthly": 30,
+    "days_monthly": 30,
+    "price_quarterly": 147,
+    "sachets_quarterly": 90,
+    "days_quarterly": 90,
+    "price_onetime": 67,
+    "sachets_onetime": 30,
+    "welcome_kit_contents": "Steel shaker, travel tin for 7 sachets, 30-day protocol card",
+    "welcome_kit_note": "Free with your first subscription delivery",
+    "free_shipping_text": "Free shipping in NL & BE",
+    "shipping_other_text": "Other countries calculated at checkout",
+
+    "start_cntdr": 57,
+    "start_diy": 175,
+    "start_price_date": "November 2026",
+    "start_source_text": "Separate products at the same daily doses, standard pack sizes at Dutch and EU webshops,",
+
+    "company_name": "",
+    "company_kvk": "",
+    "company_vat": "",
+    "company_address": "",
+    "company_address_is_correspondence": false,
+    "contact_email": "",
+    "contact_phone": "",
+    "whatsapp_url": "",
+    "opening_hours": "",
+    "response_time": "",
+    "partnerships_email": "",
+
+    "caffeine_warning": "Contains caffeine (100 mg per sachet). Not recommended for children or pregnant or breastfeeding women.",
+    "supplement_disclaimer": "Food supplement. Not a substitute for a varied and balanced diet and a healthy lifestyle. Do not exceed the recommended daily dose. Not intended to diagnose, treat, cure or prevent any disease.",
+    "research_disclaimer": "Ingredient benefits are based on published research. Individual results vary.",
+
+    "guarantee_days": 60,
+    "guarantee_min_use_days": 21,
+    "guarantee_short": "60-day guarantee on your first box",
+    "guarantee_terms": "Your first order, one box per customer — on the 3-Month plan, that is one of the three boxes in your first delivery. Use it for at least 21 days, then email us with your order number within 60 days of delivery and we refund that box. No return shipping. The Welcome Kit is yours to keep. Claiming a refund also cancels your subscription."
+  }
+}

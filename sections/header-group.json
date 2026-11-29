@@ -1,0 +1,29 @@
+{
+  "name": "Header group",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "message-1": { "type": "message", "settings": { "text": "Free shipping in NL & BE" } },
+        "message-2": { "type": "message", "settings": { "text": "Welcome Kit with your first subscription delivery" } }
+      },
+      "block_order": ["message-1", "message-2"],
+      "settings": {}
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "logo_text": "CNTDR",
+        "logo_sub": "Protocol",
+        "logo_width": 120,
+        "menu": "main-menu",
+        "cta_label": "Shop CNTDR AM",
+        "show_language_switcher": true,
+        "show_cart": true,
+        "sticky": true
+      }
+    }
+  },
+  "order": ["announcement-bar", "header"]
+}

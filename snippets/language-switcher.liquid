@@ -1,0 +1,21 @@
+{%- comment -%}
+  EN / NL switcher. Works with Shopify Markets / languages. Renders nothing when only one language is published.
+  Params: id (unique string), tone ('dark' for use on dark backgrounds)
+{%- endcomment -%}
+{%- if localization.available_languages.size > 1 -%}
+  {%- form 'localization', id: id, class: 'lang' -%}
+    <div class="lang__group{% if tone == 'dark' %} lang__group--dark{% endif %}" role="group" aria-label="{{ 'general.language' | t }}">
+      {%- for language in localization.available_languages -%}
+        {%- unless forloop.first -%}<span aria-hidden="true" class="lang__sep">/</span>{%- endunless -%}
+        <button
+          type="submit"
+          name="language_code"
+          value="{{ language.iso_code }}"
+          lang="{{ language.iso_code }}"
+          class="lang__btn"
+          aria-pressed="{% if language.iso_code == localization.language.iso_code %}true{% else %}false{% endif %}"
+        >{{ language.iso_code | upcase }}</button>
+      {%- endfor -%}
+    </div>
+  {%- endform -%}
+{%- endif -%}

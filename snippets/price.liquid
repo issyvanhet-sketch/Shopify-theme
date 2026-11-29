@@ -1,0 +1,8 @@
+{%- comment -%}
+  Prints an amount (in whole currency units, e.g. 57 or 49.5) formatted with the store's money format.
+  Usage: {% render 'price', amount: settings.price_monthly %}
+{%- endcomment -%}
+{%- liquid
+  assign price_cents = amount | times: 100 | round
+  echo price_cents | money_without_trailing_zeros
+-%}

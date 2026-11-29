@@ -1,0 +1,15 @@
+{%- comment -%}
+  Open Graph / Twitter meta tags. Rendered from layout/theme.liquid.
+{%- endcomment -%}
+<meta property="og:site_name" content="{{ shop.name | escape }}">
+<meta property="og:url" content="{{ canonical_url }}">
+<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:type" content="{% if template.name == 'product' %}product{% else %}website{% endif %}">
+{%- if page_description %}
+  <meta property="og:description" content="{{ page_description | escape }}">
+{%- endif %}
+{%- if page_image %}
+  <meta property="og:image" content="http:{{ page_image | image_url: width: 1200 }}">
+  <meta property="og:image:secure_url" content="https:{{ page_image | image_url: width: 1200 }}">
+{%- endif %}
+<meta name="twitter:card" content="summary_large_image">

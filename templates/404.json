@@ -1,0 +1,24 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-404",
+      "blocks": {
+        "link-science": { "type": "link", "settings": { "label": "Science", "link": "/pages/science" } },
+        "link-quality": { "type": "link", "settings": { "label": "Quality", "link": "/pages/quality" } },
+        "link-faq": { "type": "link", "settings": { "label": "FAQ", "link": "/pages/faq" } },
+        "link-contact": { "type": "link", "settings": { "label": "Contact", "link": "/pages/contact" } }
+      },
+      "block_order": ["link-science", "link-quality", "link-faq", "link-contact"],
+      "settings": {
+        "eyebrow": "Error 404",
+        "code": "404",
+        "heading": "This page missed its alarm.",
+        "text": "The page you're looking for doesn't exist or has moved. Your morning doesn't have to.",
+        "primary_label": "Back to home",
+        "primary_link": "/",
+        "secondary_label": "Shop CNTDR AM"
+      }
+    }
+  },
+  "order": ["main"]
+}

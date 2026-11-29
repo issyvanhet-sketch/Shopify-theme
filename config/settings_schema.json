@@ -1,0 +1,85 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "CNTDR Protocol",
+    "theme_version": "1.0.0",
+    "theme_author": "CNTDR Protocol",
+    "theme_documentation_url": "https://cntdrprotocol.com",
+    "theme_support_email": "hello@cntdrprotocol.com"
+  },
+  {
+    "name": "Colors",
+    "settings": [
+      { "type": "color", "id": "color_ww", "label": "Background (--ww)", "default": "#F5F4EF" },
+      { "type": "color", "id": "color_gr", "label": "Text and dark surfaces (--gr)", "default": "#191C18" },
+      { "type": "color", "id": "color_si", "label": "Silver / secondary surface (--si)", "default": "#DADCD5" },
+      { "type": "color", "id": "color_li", "label": "Lime accent (--li)", "default": "#C3DA78" },
+      { "type": "color", "id": "color_soft", "label": "Soft text (--soft)", "default": "#4B4F4A" }
+    ]
+  },
+  {
+    "name": "Pricing",
+    "settings": [
+      { "type": "paragraph", "content": "Central prices used by every section. Amounts are whole currency units (e.g. 57 = €57). Make sure they match your product variants / selling plans in Shopify." },
+      { "type": "header", "content": "Plans" },
+      { "type": "number", "id": "price_monthly", "label": "Monthly subscription price", "default": 57 },
+      { "type": "number", "id": "sachets_monthly", "label": "Monthly: sachets per delivery", "default": 30 },
+      { "type": "number", "id": "days_monthly", "label": "Monthly: days between deliveries", "default": 30 },
+      { "type": "number", "id": "price_quarterly", "label": "3-Month subscription price", "info": "Total for the 3-Month delivery. Per-box price and saving are calculated.", "default": 147 },
+      { "type": "number", "id": "sachets_quarterly", "label": "3-Month: sachets per delivery", "default": 90 },
+      { "type": "number", "id": "days_quarterly", "label": "3-Month: days between deliveries", "default": 90 },
+      { "type": "number", "id": "price_onetime", "label": "One-time purchase price", "default": 67 },
+      { "type": "number", "id": "sachets_onetime", "label": "One-time: sachets", "default": 30 },
+      { "type": "header", "content": "Welcome Kit and shipping" },
+      { "type": "text", "id": "welcome_kit_contents", "label": "Welcome Kit contents", "default": "Steel shaker, travel tin for 7 sachets, 30-day protocol card" },
+      { "type": "text", "id": "welcome_kit_note", "label": "Welcome Kit availability", "default": "Free with your first subscription delivery" },
+      { "type": "text", "id": "free_shipping_text", "label": "Free shipping text", "default": "Free shipping in NL & BE" },
+      { "type": "text", "id": "shipping_other_text", "label": "Other countries shipping text", "default": "Other countries calculated at checkout" }
+    ]
+  },
+  {
+    "name": "Start-cost comparison",
+    "settings": [
+      { "type": "paragraph", "content": "Used by the “Start for €57. Not €175.” blocks on every page." },
+      { "type": "number", "id": "start_cntdr", "label": "Start cost with CNTDR AM", "default": 57 },
+      { "type": "number", "id": "start_diy", "label": "Start cost building it yourself", "default": 175 },
+      { "type": "text", "id": "start_price_date", "label": "Price check date (month and year)", "info": "Shown in the source line under the comparison.", "default": "November 2026" },
+      { "type": "text", "id": "start_source_text", "label": "Source line", "default": "Separate products at the same daily doses, standard pack sizes at Dutch and EU webshops," }
+    ]
+  },
+  {
+    "name": "Company",
+    "settings": [
+      { "type": "paragraph", "content": "Leave a field empty to hide it everywhere." },
+      { "type": "text", "id": "company_name", "label": "Company name" },
+      { "type": "text", "id": "company_kvk", "label": "KvK number" },
+      { "type": "text", "id": "company_vat", "label": "VAT number" },
+      { "type": "textarea", "id": "company_address", "label": "Address" },
+      { "type": "checkbox", "id": "company_address_is_correspondence", "label": "Address is a correspondence address (no visits)", "default": false },
+      { "type": "header", "content": "Contact" },
+      { "type": "text", "id": "contact_email", "label": "Contact email" },
+      { "type": "text", "id": "contact_phone", "label": "Phone" },
+      { "type": "url", "id": "whatsapp_url", "label": "WhatsApp link" },
+      { "type": "text", "id": "opening_hours", "label": "Opening hours" },
+      { "type": "text", "id": "response_time", "label": "Response time", "info": "e.g. 24 hours" },
+      { "type": "text", "id": "partnerships_email", "label": "Partnerships email" }
+    ]
+  },
+  {
+    "name": "Legal text",
+    "settings": [
+      { "type": "textarea", "id": "caffeine_warning", "label": "Caffeine warning", "default": "Contains caffeine (100 mg per sachet). Not recommended for children or pregnant or breastfeeding women." },
+      { "type": "textarea", "id": "supplement_disclaimer", "label": "Food supplement disclaimer", "default": "Food supplement. Not a substitute for a varied and balanced diet and a healthy lifestyle. Do not exceed the recommended daily dose. Not intended to diagnose, treat, cure or prevent any disease." },
+      { "type": "text", "id": "research_disclaimer", "label": "Research disclaimer", "default": "Ingredient benefits are based on published research. Individual results vary." }
+    ]
+  },
+  {
+    "name": "Guarantee",
+    "settings": [
+      { "type": "number", "id": "guarantee_days", "label": "Guarantee period (days)", "default": 60 },
+      { "type": "number", "id": "guarantee_min_use_days", "label": "Minimum use before a claim (days)", "default": 21 },
+      { "type": "text", "id": "guarantee_short", "label": "Short guarantee line", "default": "60-day guarantee on your first box" },
+      { "type": "textarea", "id": "guarantee_terms", "label": "Full guarantee terms", "default": "Your first order, one box per customer — on the 3-Month plan, that is one of the three boxes in your first delivery. Use it for at least 21 days, then email us with your order number within 60 days of delivery and we refund that box. No return shipping. The Welcome Kit is yours to keep. Claiming a refund also cancels your subscription." }
+    ]
+  }
+]

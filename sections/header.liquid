@@ -1,0 +1,83 @@
+{%- liquid
+  assign menu_handle = section.settings.menu
+  assign main_menu = linklists[menu_handle]
+-%}
+
+<header class="nv{% if section.settings.sticky %} nv--sticky{% endif %}" data-header>
+  <nav class="nv__bar" aria-label="{{ 'general.main_navigation' | t }}">
+    <a class="nv__logo" href="{{ routes.root_url }}">
+      {%- if section.settings.logo_image != blank -%}
+        {{ section.settings.logo_image | image_url: width: 480 | image_tag: loading: 'eager', width: section.settings.logo_width, alt: shop.name, class: 'nv__logo-img' }}
+      {%- else -%}
+        {%- if section.settings.logo_text != blank -%}<span class="nv__logo-text">{{ section.settings.logo_text }}</span>{%- endif -%}
+        {%- if section.settings.logo_sub != blank -%}<span class="nv__logo-sub">{{ section.settings.logo_sub }}</span>{%- endif -%}
+      {%- endif -%}
+    </a>
+
+    {%- if main_menu != blank and main_menu.links.size > 0 -%}
+      <div class="nv__links">
+        {%- for link in main_menu.links -%}
+          <a href="{{ link.url }}"{% if link.current or link.child_current %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+
+    <div class="nv__end">
+      {%- if section.settings.show_language_switcher -%}
+        <div class="nv__lang">{% render 'language-switcher', id: 'header-localization' %}</div>
+      {%- endif -%}
+
+      {%- if section.settings.show_cart -%}
+        <a class="nv__cart" href="{{ routes.cart_url }}" aria-label="{{ 'general.cart' | t }}">
+          {% render 'icon', name: 'cart' %}
+          <span class="nv__count" data-cart-count{% if cart.item_count == 0 %} hidden{% endif %}>{{ cart.item_count }}</span>
+        </a>
+      {%- endif -%}
+
+      {%- if section.settings.cta_label != blank -%}
+        <a class="nv__cta btn btn--sm" href="{{ section.settings.shop_product.url | default: routes.all_products_collection_url }}">{{ section.settings.cta_label }}</a>
+      {%- endif -%}
+
+      <button type="button" class="nv__burger" aria-expanded="false" aria-controls="nav-panel" aria-label="{{ 'general.open_menu' | t }}" data-menu-toggle data-label-open="{{ 'general.open_menu' | t }}" data-label-close="{{ 'general.close_menu' | t }}">
+        <span data-icon-open>{% render 'icon', name: 'menu' %}</span>
+        <span data-icon-close hidden>{% render 'icon', name: 'close' %}</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nv__panel" id="nav-panel" data-menu-panel hidden>
+    {%- if main_menu != blank -%}
+      {%- for link in main_menu.links -%}
+        <a class="nv__panel-link" href="{{ link.url }}"{% if link.current or link.child_current %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {%- endfor -%}
+    {%- endif -%}
+    {%- if section.settings.show_language_switcher -%}
+      <div class="nv__panel-lang">{% render 'language-switcher', id: 'header-localization-mobile' %}</div>
+    {%- endif -%}
+    {%- if section.settings.cta_label != blank -%}
+      <a class="btn btn--block" href="{{ section.settings.shop_product.url | default: routes.all_products_collection_url }}">{{ section.settings.cta_label }}</a>
+    {%- endif -%}
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "class": "section-header",
+  "settings": [
+    { "type": "header", "content": "Logo" },
+    { "type": "text", "id": "logo_text", "label": "Logo text", "default": "CNTDR" },
+    { "type": "text", "id": "logo_sub", "label": "Logo sub-label", "default": "Protocol" },
+    { "type": "image_picker", "id": "logo_image", "label": "Logo image (optional)", "info": "Replaces the text logo when set." },
+    { "type": "range", "id": "logo_width", "label": "Logo image width", "min": 60, "max": 240, "step": 10, "unit": "px", "default": 120 },
+
+    { "type": "header", "content": "Navigation" },
+    { "type": "link_list", "id": "menu", "label": "Menu", "default": "main-menu", "info": "Rename menu items in Content → Menus. Rename the Quality link there (e.g. \"Quality\" or \"Quality & Lab Reports\")." },
+    { "type": "text", "id": "cta_label", "label": "Button label", "default": "Shop CNTDR AM" },
+    { "type": "product", "id": "shop_product", "label": "Button links to product", "info": "Falls back to the all-products collection when empty." },
+    { "type": "checkbox", "id": "show_language_switcher", "label": "Show language switcher (EN / NL)", "default": true },
+    { "type": "checkbox", "id": "show_cart", "label": "Show cart icon", "default": true },
+    { "type": "checkbox", "id": "sticky", "label": "Sticky header", "default": true }
+  ]
+}
+{% endschema %}

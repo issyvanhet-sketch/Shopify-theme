@@ -1,0 +1,27 @@
+{
+  "name": "Footer group",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "col-shop": { "type": "menu", "settings": { "heading": "Shop", "menu": "footer-shop" } },
+        "col-learn": { "type": "menu", "settings": { "heading": "Learn", "menu": "footer-learn" } },
+        "col-company": { "type": "menu", "settings": { "heading": "Company", "menu": "footer-company" } },
+        "col-legal": { "type": "menu", "settings": { "heading": "Legal", "menu": "footer" } }
+      },
+      "block_order": ["col-shop", "col-learn", "col-company", "col-legal"],
+      "settings": {
+        "wordmark": "CNTDR",
+        "wordmark_sub": "Protocol",
+        "copyright_text": "CNTDR Protocol",
+        "show_payment_icons": true,
+        "show_language_switcher": true,
+        "show_company_line": true,
+        "show_caffeine": true,
+        "show_disclaimer": true
+      }
+    }
+  },
+  "order": ["footer"]
+}

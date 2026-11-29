@@ -1,0 +1,35 @@
+{
+  "general": {
+    "skip_to_content": "Ga naar inhoud",
+    "tagged": "getagd \"{{ tags }}\"",
+    "page": "Pagina {{ page }}",
+    "announcement": "Aankondiging",
+    "main_navigation": "Hoofdnavigatie",
+    "open_menu": "Menu openen",
+    "close_menu": "Menu sluiten",
+    "cart": "Winkelwagen",
+    "language": "Taal",
+    "payment_methods": "Betaalmethoden",
+    "helpful_links": "Handige links"
+  },
+  "buttons": {
+    "add_to_cart": "In winkelwagen",
+    "checkout": "Afrekenen",
+    "continue_shopping": "Verder winkelen",
+    "back_to_home": "Terug naar home",
+    "send": "Bericht versturen",
+    "subscribe": "Aanmelden"
+  },
+  "labels": {
+    "email": "E-mail",
+    "name": "Naam",
+    "message": "Bericht",
+    "quantity": "Aantal",
+    "subtotal": "Subtotaal",
+    "required": "Verplicht"
+  },
+  "errors": {
+    "required": "Dit veld is verplicht.",
+    "email": "Vul een geldig e-mailadres in."
+  }
+}
